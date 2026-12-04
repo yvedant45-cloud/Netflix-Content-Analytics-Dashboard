@@ -8,7 +8,8 @@ This dashboard provides insights into Netflix content distribution, genres, rati
 
 ## Dashboard Preview
 
-*Dashboard screenshot will be displayed here.*
+<img width="517" height="337" alt="Screenshot 2026-12-04 192630" src="https://github.com/user-attachments/assets/0ea643dc-c2fc-445f-b38d-27d81a442446" />
+
 
 ## Key Performance Indicators
 
